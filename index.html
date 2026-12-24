@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#070a14">
+<title>Winterschloss</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #070a14; color: #e9e6df; font-family: Georgia, "Times New Roman", serif; user-select: none; }
+  canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+  #start { position: fixed; inset: 0; display: flex; flex-direction: column; justify-content: center; padding-left: 7vw; background: linear-gradient(90deg, rgba(4,6,14,.86), rgba(4,6,14,.3) 60%, transparent); cursor: pointer; }
+  #start h1 { font-weight: 400; font-size: clamp(34px, 5.4vw, 78px); margin: 0 0 .15em; }
+  #start p { margin: .3em 0; font-size: 19px; color: #d3d6e0; }
+  #start .tasten { font: 15px/1.8 "Segoe UI", sans-serif; color: #b9bfcc; margin-top: 1.6em; }
+  #start b { color: #ffc27a; font-weight: 600; }
+  #info { position: fixed; left: 18px; bottom: 14px; font: 14px "Segoe UI", sans-serif; text-shadow: 0 0 4px #000, 0 1px 2px #000; display: none; white-space: pre; }
+  #ort { position: fixed; left: 0; right: 0; top: 26px; text-align: center; font-size: 22px; text-shadow: 0 0 6px #000, 0 1px 3px #000; opacity: 0; transition: opacity .8s; pointer-events: none; }
+  .aus { display: none !important; }
+  #quellen { position: fixed; right: 18px; bottom: 12px; font: 13px "Segoe UI", sans-serif; color: #b9bfcc; } #start.aus ~ #quellen { display: none; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "./lib/build/three.webgpu.js",
+  "three/webgpu": "./lib/build/three.webgpu.js",
+  "three/tsl": "./lib/build/three.tsl.js",
+  "three/addons/": "./lib/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="start"><h1>Winterschloss</h1><p>Winterabend, von außen</p><p id="meldung">Das Schloss wird aufgebaut …</p>
+<div class="tasten"><b>W A S D</b> gehen &nbsp; <b>Maus</b> umsehen &nbsp; <b>Umschalt</b> rennen &nbsp; <b>Leertaste</b> springen<br><b>1 bis 8</b> Aussichtspunkte &nbsp; <b>R</b> Rundflug &nbsp; <b>Q</b> Grafik schön/schnell &nbsp; <b>M</b> Ton &nbsp; <b>Esc</b> Pause &nbsp; <b>F3</b> Messwerte</div></div>
+<a id="quellen" href="quellen.html" target="_blank" rel="noopener" onclick="event.stopPropagation()">Quellen · Gelände: Bayerische Vermessungsverwaltung, CC BY 4.0</a>
+<div id="ort"></div><div id="info"></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
