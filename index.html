@@ -6,6 +6,17 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#070a14">
 <title>Winterschloss</title>
+<meta name="description" content="Ein verschneites Schloss am Winterabend mit Schlucht und Brücke – in 3D zum Durchlaufen.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Winterschloss">
+<meta property="og:description" content="Ein verschneites Schloss am Winterabend mit Schlucht und Brücke – in 3D zum Durchlaufen.">
+<meta property="og:url" content="https://winterschloss.kompassapps.de/">
+<meta property="og:image" content="https://winterschloss.kompassapps.de/vorschau.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
 <style>
   html, body { margin: 0; height: 100%; overflow: hidden; background: #070a14; color: #e9e6df; font-family: Georgia, "Times New Roman", serif; user-select: none; }
   canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
@@ -18,6 +29,7 @@
   #ort { position: fixed; left: 0; right: 0; top: 26px; text-align: center; font-size: 22px; text-shadow: 0 0 6px #000, 0 1px 3px #000; opacity: 0; transition: opacity .8s; pointer-events: none; }
   .aus { display: none !important; }
   #quellen { position: fixed; right: 18px; bottom: 12px; font: 13px "Segoe UI", sans-serif; color: #b9bfcc; } #start.aus ~ #quellen { display: none; }
+  @media (pointer: coarse) { #ort { top: 48px; font-size: 18px; } #quellen { left: 7vw; right: 12px; bottom: 8px; font-size: 11px; } }
 </style>
 <script type="importmap">
 { "imports": {
@@ -33,6 +45,8 @@
 <div class="tasten"><b>W A S D</b> gehen &nbsp; <b>Maus</b> umsehen &nbsp; <b>Umschalt</b> rennen &nbsp; <b>Leertaste</b> springen<br><b>1 bis 8</b> Aussichtspunkte &nbsp; <b>R</b> Rundflug &nbsp; <b>Q</b> Grafik schön/schnell &nbsp; <b>M</b> Ton &nbsp; <b>Esc</b> Pause &nbsp; <b>F3</b> Messwerte</div></div>
 <a id="quellen" href="quellen.html" target="_blank" rel="noopener" onclick="event.stopPropagation()">Quellen · Gelände: Bayerische Vermessungsverwaltung, CC BY 4.0</a>
 <div id="ort"></div><div id="info"></div>
+<script src="handy.js" data-tasten="Digit1-8:Aussicht,KeyR:Rundflug,KeyQ:Schnelle Grafik,KeyM:Ton"></script>
 <script type="module" src="js/main.js"></script>
+<script src="kompass-start.js" data-ziel="frei"></script>
 </body>
 </html>
